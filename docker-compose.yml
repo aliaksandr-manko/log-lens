@@ -1,0 +1,14 @@
+services:
+  log-lens:
+    build: .
+    ports:
+      - "3001:3001"
+    environment:
+      PORT: "3001"
+      DATABASE_PATH: /data/loglens.sqlite
+      CLIENT_ORIGIN: http://localhost:3001
+    volumes:
+      - loglens-data:/data
+
+volumes:
+  loglens-data:
