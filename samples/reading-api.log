@@ -1,0 +1,43 @@
+2026-03-12T08:02:01.005Z INFO [reading-api] accepted batch of 12 readings
+2026-03-12T08:08:01.005Z INFO [reading-api] accepted batch of 18 readings
+2026-03-12T08:14:11.441Z ERROR [reading-api] request_id=req-7c2e pool exhausted while storing reading (waited 5000 ms, active 20)
+2026-03-12T08:14:11.455Z ERROR [reading-api] request_id=req-7c2e connection timeout after 5000ms talking to postgres 10.4.0.18:5432
+2026-03-12T08:14:22.420Z ERROR [reading-api] request_id=req-a11d connection timeout after 5000ms talking to postgres 10.4.0.18:5432
+2026-03-12T08:14:34.400Z ERROR [reading-api] request_id=req-a11e pool exhausted while storing reading (waited 5000 ms, active 22)
+2026-03-12T08:14:46.420Z ERROR [reading-api] request_id=req-a11f connection timeout after 5000ms talking to postgres 10.4.0.18:5432
+2026-03-12T08:15:10.400Z ERROR [reading-api] request_id=req-a120 pool exhausted while storing reading (waited 3000 ms, active 20)
+2026-03-12T08:15:22.420Z ERROR [reading-api] request_id=req-a121 connection timeout after 5000ms talking to postgres 10.4.0.18:5432
+2026-03-12T08:15:34.400Z ERROR [reading-api] request_id=req-a122 pool exhausted while storing reading (waited 5000 ms, active 20)
+2026-03-12T08:15:46.420Z ERROR [reading-api] request_id=req-a123 connection timeout after 5000ms talking to postgres 10.4.0.18:5432
+2026-03-12T08:16:10.400Z ERROR [reading-api] request_id=req-a124 pool exhausted while storing reading (waited 3000 ms, active 21)
+2026-03-12T08:16:22.420Z ERROR [reading-api] request_id=req-a125 connection timeout after 5000ms talking to postgres 10.4.0.18:5432
+2026-03-12T08:16:34.400Z ERROR [reading-api] request_id=req-a126 pool exhausted while storing reading (waited 5000 ms, active 21)
+2026-03-12T08:16:46.420Z ERROR [reading-api] request_id=req-a127 connection timeout after 5000ms talking to postgres 10.4.0.18:5432
+2026-03-12T08:17:10.400Z ERROR [reading-api] request_id=req-a128 pool exhausted while storing reading (waited 3000 ms, active 22)
+2026-03-12T08:17:22.420Z ERROR [reading-api] request_id=req-a129 connection timeout after 5000ms talking to postgres 10.4.0.18:5432
+2026-03-12T08:17:34.400Z ERROR [reading-api] request_id=req-a12a pool exhausted while storing reading (waited 5000 ms, active 22)
+2026-03-12T08:17:46.420Z ERROR [reading-api] request_id=req-a12b connection timeout after 5000ms talking to postgres 10.4.0.18:5432
+2026-03-12T08:18:10.400Z ERROR [reading-api] request_id=req-a12c pool exhausted while storing reading (waited 3000 ms, active 20)
+2026-03-12T08:18:22.420Z ERROR [reading-api] request_id=req-a12d connection timeout after 5000ms talking to postgres 10.4.0.18:5432
+2026-03-12T08:18:34.400Z ERROR [reading-api] request_id=req-a12e pool exhausted while storing reading (waited 5000 ms, active 20)
+2026-03-12T08:18:46.420Z ERROR [reading-api] request_id=req-a12f connection timeout after 5000ms talking to postgres 10.4.0.18:5432
+2026-03-12T08:19:10.400Z ERROR [reading-api] request_id=req-a130 pool exhausted while storing reading (waited 3000 ms, active 21)
+2026-03-12 08:19:22,118 ERROR [reading-api] request_id=req-a131 connection timeout after 3000ms talking to postgres 10.4.0.18:5432
+2026-03-12T08:19:34.400Z ERROR [reading-api] request_id=req-a132 pool exhausted while storing reading (waited 5000 ms, active 21)
+2026-03-12T08:19:46.420Z ERROR [reading-api] request_id=req-a133 connection timeout after 5000ms talking to postgres 10.4.0.18:5432
+2026-03-12T08:20:10.400Z ERROR [reading-api] request_id=req-a134 pool exhausted while storing reading (waited 3000 ms, active 22)
+2026-03-12T08:20:22.420Z ERROR [reading-api] request_id=req-a135 connection timeout after 5000ms talking to postgres 10.4.0.18:5432
+2026-03-12T08:20:34.400Z ERROR [reading-api] request_id=req-a136 pool exhausted while storing reading (waited 5000 ms, active 22)
+2026-03-12T08:20:46.420Z ERROR [reading-api] request_id=req-a137 connection timeout after 5000ms talking to postgres 10.4.0.18:5432
+2026-03-12T08:21:10.400Z ERROR [reading-api] request_id=req-a138 pool exhausted while storing reading (waited 3000 ms, active 20)
+2026-03-12T08:21:22.420Z ERROR [reading-api] request_id=req-a139 connection timeout after 5000ms talking to postgres 10.4.0.18:5432
+2026-03-12T08:21:34.400Z ERROR [reading-api] request_id=req-a13a pool exhausted while storing reading (waited 5000 ms, active 20)
+2026-03-12T08:21:44.010Z WARN reading-api - retry budget exhausted for request_id=req-7c2e
+2026-03-12T08:21:46.420Z ERROR [reading-api] request_id=req-a13b connection timeout after 5000ms talking to postgres 10.4.0.18:5432
+2026-03-12T08:22:10.400Z ERROR [reading-api] request_id=req-a13c pool exhausted while storing reading (waited 3000 ms, active 21)
+2026-03-12T08:22:22.420Z ERROR [reading-api] request_id=req-a13d connection timeout after 5000ms talking to postgres 10.4.0.18:5432
+2026-03-12T08:22:34.400Z ERROR [reading-api] request_id=req-a13e pool exhausted while storing reading (waited 5000 ms, active 21)
+2026-03-12T08:22:46.420Z ERROR [reading-api] request_id=req-a13f connection timeout after 5000ms talking to postgres 10.4.0.18:5432
+2026-03-12T08:25:01.005Z INFO [reading-api] accepted batch of 35 readings
+2026-03-12T08:40:01.005Z INFO [reading-api] accepted batch of 50 readings
+[reader] log chunk ended early

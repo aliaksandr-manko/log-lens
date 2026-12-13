@@ -1,0 +1,170 @@
+10.8.0.22 - - [12/Mar/2026:08:00:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.1.5 - - [12/Mar/2026:08:00:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a101" 0.040
+10.8.2.40 - - [12/Mar/2026:08:00:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a102" 0.060
+10.8.0.14 - - [12/Mar/2026:08:01:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.22 - - [12/Mar/2026:08:01:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a103" 0.040
+10.8.1.5 - - [12/Mar/2026:08:01:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a104" 0.060
+10.8.2.40 - - [12/Mar/2026:08:02:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.14 - - [12/Mar/2026:08:02:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a105" 0.040
+10.8.0.22 - - [12/Mar/2026:08:02:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a106" 0.060
+10.8.1.5 - - [12/Mar/2026:08:03:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.1.5 - - [12/Mar/2026:08:03:12 +0000] "POST /api/v1/readings HTTP/1.1" 401 64 "-" "DeviceAgent/2.4.1" "req-a170" 0.021
+10.8.2.40 - - [12/Mar/2026:08:03:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a107" 0.040
+10.8.0.14 - - [12/Mar/2026:08:03:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a108" 0.060
+10.8.0.22 - - [12/Mar/2026:08:04:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.1.5 - - [12/Mar/2026:08:04:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a109" 0.040
+10.8.2.40 - - [12/Mar/2026:08:04:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a10a" 0.060
+10.8.0.14 - - [12/Mar/2026:08:05:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.22 - - [12/Mar/2026:08:05:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a10b" 0.040
+10.8.1.5 - - [12/Mar/2026:08:05:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a10c" 0.060
+10.8.2.40 - - [12/Mar/2026:08:06:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.14 - - [12/Mar/2026:08:06:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a10d" 0.040
+10.8.2.40 - - [12/Mar/2026:08:06:22 +0000] "GET /api/v1/devices/99001 HTTP/1.1" 404 54 "-" "DeviceAgent/2.4.1" "req-a175" 0.018
+10.8.0.22 - - [12/Mar/2026:08:06:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a10e" 0.060
+10.8.1.5 - - [12/Mar/2026:08:07:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.2.40 - - [12/Mar/2026:08:07:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a10f" 0.040
+10.8.0.14 - - [12/Mar/2026:08:07:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a110" 0.060
+10.8.0.22 - - [12/Mar/2026:08:08:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.1.5 - - [12/Mar/2026:08:08:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a111" 0.040
+10.8.2.40 - - [12/Mar/2026:08:08:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a112" 0.060
+10.8.0.14 - - [12/Mar/2026:08:09:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.22 - - [12/Mar/2026:08:09:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a113" 0.040
+10.8.1.5 - - [12/Mar/2026:08:09:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a114" 0.060
+10.8.2.40 - - [12/Mar/2026:08:09:44 +0000] "POST /api/v1/readings HTTP/1.1" 401 64 "-" "DeviceAgent/2.4.1" "req-a171" 0.021
+10.8.2.40 - - [12/Mar/2026:08:10:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.14 - - [12/Mar/2026:08:10:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a115" 0.040
+10.8.0.22 - - [12/Mar/2026:08:10:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a116" 0.060
+10.8.1.5 - - [12/Mar/2026:08:11:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.14 - - [12/Mar/2026:08:11:08 +0000] "GET /api/v1/devices/99014 HTTP/1.1" 404 54 "-" "DeviceAgent/2.4.1" "req-a176" 0.018
+10.8.2.40 - - [12/Mar/2026:08:11:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a117" 0.040
+10.8.0.14 - - [12/Mar/2026:08:11:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a118" 0.060
+10.8.0.22 - - [12/Mar/2026:08:12:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.1.5 - - [12/Mar/2026:08:12:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a119" 0.040
+10.8.2.40 - - [12/Mar/2026:08:12:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a11a" 0.060
+10.8.0.14 - - [12/Mar/2026:08:13:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.22 - - [12/Mar/2026:08:13:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a11b" 0.040
+10.8.1.5 - - [12/Mar/2026:08:13:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a11c" 0.060
+10.8.2.40 - - [12/Mar/2026:08:14:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.14 - - [12/Mar/2026:08:14:11 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-7c2e" 5.012
+10.8.0.14 - - [12/Mar/2026:08:14:22 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a11d" 4.000
+10.8.0.22 - - [12/Mar/2026:08:14:34 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a11e" 5.000
+10.8.1.5 - - [12/Mar/2026:08:14:46 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a11f" 3.000
+10.8.2.40 - - [12/Mar/2026:08:15:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.14 - - [12/Mar/2026:08:15:10 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a120" 4.000
+10.8.0.22 - - [12/Mar/2026:08:15:22 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" req_id=req-a121 rt=5.000
+10.8.1.5 - - [12/Mar/2026:08:15:34 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a122" 6.000
+10.8.2.40 - - [12/Mar/2026:08:15:46 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a123" 4.000
+10.8.0.14 - - [12/Mar/2026:08:16:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.22 - - [12/Mar/2026:08:16:10 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a124" 3.000
+10.8.1.5 - - [12/Mar/2026:08:16:22 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a125" 4.000
+10.8.2.40 - - [12/Mar/2026:08:16:34 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a126" 5.000
+10.8.0.14 - - [12/Mar/2026:08:16:46 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a127" 3.000
+10.8.0.14 - - [12/Mar/2026:08:16:48 +0000] "POST /api/v1/readings HTTP/1.1" 504 96 "-" "DeviceAgent/2.4.1" "req-a16e" 15.200
+10.8.0.22 - - [12/Mar/2026:08:17:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.1.5 - - [12/Mar/2026:08:17:10 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a128" 4.000
+10.8.2.40 - - [12/Mar/2026:08:17:22 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a129" 5.000
+10.8.0.14 - - [12/Mar/2026:08:17:34 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a12a" 6.000
+10.8.0.22 - - [12/Mar/2026:08:17:46 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a12b" 4.000
+10.8.1.5 - - [12/Mar/2026:08:18:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.2.40 - - [12/Mar/2026:08:18:10 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a12c" 3.000
+10.8.0.14 - - [12/Mar/2026:08:18:22 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a12d" 4.000
+10.8.0.22 - - [12/Mar/2026:08:18:33 +0000] "POST /api/v1/readings HTTP/1.1" 504 96 "-" "DeviceAgent/2.4.1" "req-a16f" 15.200
+10.8.0.22 - - [12/Mar/2026:08:18:34 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a12e" 5.000
+10.8.1.5 - - [12/Mar/2026:08:18:46 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a12f" 3.000
+10.8.2.40 - - [12/Mar/2026:08:19:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.14 - - [12/Mar/2026:08:19:10 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a130" 4.000
+10.8.0.22 - - [12/Mar/2026:08:19:22 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a131" 5.000
+10.8.1.5 - - [12/Mar/2026:08:19:34 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a132" 6.000
+10.8.2.40 - - [12/Mar/2026:08:19:46 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a133" 4.000
+10.8.0.14 - - [12/Mar/2026:08:20:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.22 - - [12/Mar/2026:08:20:10 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a134" 3.000
+10.8.1.5 - - [12/Mar/2026:08:20:22 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a135" 4.000
+10.8.2.40 - - [12/Mar/2026:08:20:34 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a136" 5.000
+10.8.0.14 - - [12/Mar/2026:08:20:46 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a137" 3.000
+10.8.0.22 - - [12/Mar/2026:08:21:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.14 - - [12/Mar/2026:08:21:05 +0000] "POST /api/v1/readings HTTP/1.1" 401 64 "-" "DeviceAgent/2.4.1" "req-a172" 0.021
+10.8.1.5 - - [12/Mar/2026:08:21:10 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a138" 4.000
+10.8.2.40 - - [12/Mar/2026:08:21:22 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a139" 5.000
+10.8.0.14 - - [12/Mar/2026:08:21:34 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a13a" 6.000
+10.8.0.22 - - [12/Mar/2026:08:21:46 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a13b" 4.000
+10.8.1.5 - - [12/Mar/2026:08:22:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.2.40 - - [12/Mar/2026:08:22:10 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a13c" 3.000
+10.8.0.14 - - [12/Mar/2026:08:22:22 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a13d" 4.000
+10.8.0.22 - - [12/Mar/2026:08:22:34 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a13e" 5.000
+10.8.1.5 - - [12/Mar/2026:08:22:46 +0000] "POST /api/v1/readings HTTP/1.1" 502 128 "-" "DeviceAgent/2.4.1" "req-a13f" 3.000
+10.8.2.40 - - [12/Mar/2026:08:23:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.14 - - [12/Mar/2026:08:23:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a140" 0.040
+10.8.0.22 - - [12/Mar/2026:08:23:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a141" 0.060
+10.8.1.5 - - [12/Mar/2026:08:24:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.2.40 - - [12/Mar/2026:08:24:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a142" 0.040
+10.8.0.14 - - [12/Mar/2026:08:24:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a143" 0.060
+10.8.0.22 - - [12/Mar/2026:08:24:37 +0000] "GET /api/v1/devices/99022 HTTP/1.1" 404 54 "-" "DeviceAgent/2.4.1" "req-a177" 0.018
+10.8.0.22 - - [12/Mar/2026:08:25:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.1.5 - - [12/Mar/2026:08:25:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a144" 0.040
+10.8.2.40 - - [12/Mar/2026:08:25:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a145" 0.060
+10.8.0.14 - - [12/Mar/2026:08:26:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.22 - - [12/Mar/2026:08:26:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a146" 0.040
+10.8.1.5 - - [12/Mar/2026:08:26:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a147" 0.060
+10.8.2.40 - - [12/Mar/2026:08:27:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.14 - - [12/Mar/2026:08:27:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a148" 0.040
+10.8.0.22 - - [12/Mar/2026:08:27:18 +0000] "POST /api/v1/readings HTTP/1.1" 401 64 "-" "DeviceAgent/2.4.1" "req-a173" 0.021
+10.8.0.22 - - [12/Mar/2026:08:27:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a149" 0.060
+10.8.1.5 - - [12/Mar/2026:08:28:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.2.40 - - [12/Mar/2026:08:28:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a14a" 0.040
+10.8.0.14 - - [12/Mar/2026:08:28:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a14b" 0.060
+10.8.0.22 - - [12/Mar/2026:08:29:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.1.5 - - [12/Mar/2026:08:29:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a14c" 0.040
+10.8.2.40 - - [12/Mar/2026:08:29:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a14d" 0.060
+10.8.0.14 - - [12/Mar/2026:08:30:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.2.40 - - [12/Mar/2026:08:30:05 +0000] "POST /api/v1/readings HTTP/1.1" 429 72 "-" "DeviceAgent/2.4.1" "req-a179" 0.011
+10.8.0.14 - - [12/Mar/2026:08:30:09 +0000] "POST /api/v1/readings HTTP/1.1" 429 72 "-" "DeviceAgent/2.4.1" "req-a17a" 0.011
+10.8.0.22 - - [12/Mar/2026:08:30:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a14e" 0.040
+10.8.1.5 - - [12/Mar/2026:08:30:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a14f" 0.060
+10.8.2.40 - - [12/Mar/2026:08:31:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.22 - - [12/Mar/2026:08:31:02 +0000] "POST /api/v1/readings HTTP/1.1" 429 72 "-" "DeviceAgent/2.4.1" "req-a17b" 0.011
+10.8.0.14 - - [12/Mar/2026:08:31:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a150" 0.040
+10.8.0.22 - - [12/Mar/2026:08:31:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a151" 0.060
+10.8.1.5 - - [12/Mar/2026:08:32:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.2.40 - - [12/Mar/2026:08:32:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a152" 0.040
+10.8.0.14 - - [12/Mar/2026:08:32:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a153" 0.060
+10.8.0.22 - - [12/Mar/2026:08:33:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.1.5 - - [12/Mar/2026:08:33:14 +0000] "GET /api/v1/devices/99001 HTTP/1.1" 404 54 "-" "DeviceAgent/2.4.1" "req-a178" 0.018
+10.8.1.5 - - [12/Mar/2026:08:33:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a154" 0.040
+10.8.2.40 - - [12/Mar/2026:08:33:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a155" 0.060
+10.8.0.14 - - [12/Mar/2026:08:34:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.22 - - [12/Mar/2026:08:34:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a156" 0.040
+10.8.1.5 - - [12/Mar/2026:08:34:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a157" 0.060
+10.8.2.40 - - [12/Mar/2026:08:35:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.14 - - [12/Mar/2026:08:35:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a158" 0.040
+10.8.0.22 - - [12/Mar/2026:08:35:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a159" 0.060
+10.8.1.5 - - [12/Mar/2026:08:36:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.2.40 - - [12/Mar/2026:08:36:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a15a" 0.040
+10.8.0.14 - - [12/Mar/2026:08:36:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a15b" 0.060
+10.8.1.5 - - [12/Mar/2026:08:36:51 +0000] "POST /api/v1/readings HTTP/1.1" 401 64 "-" "DeviceAgent/2.4.1" "req-a174" 0.021
+10.8.0.22 - - [12/Mar/2026:08:37:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.1.5 - - [12/Mar/2026:08:37:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a15c" 0.040
+10.8.2.40 - - [12/Mar/2026:08:37:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a15d" 0.060
+10.8.0.14 - - [12/Mar/2026:08:38:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.22 - - [12/Mar/2026:08:38:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a15e" 0.040
+10.8.1.5 - - [12/Mar/2026:08:38:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a15f" 0.060
+10.8.2.40 - - [12/Mar/2026:08:39:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.14 - - [12/Mar/2026:08:39:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a160" 0.040
+10.8.0.22 - - [12/Mar/2026:08:39:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a161" 0.060
+10.8.1.5 - - [12/Mar/2026:08:40:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.2.40 - - [12/Mar/2026:08:40:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a162" 0.040
+10.8.0.14 - - [12/Mar/2026:08:40:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a163" 0.060
+10.8.0.22 - - [12/Mar/2026:08:41:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.1.5 - - [12/Mar/2026:08:41:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a164" 0.040
+10.8.2.40 - - [12/Mar/2026:08:41:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a165" 0.060
+10.8.0.14 - - [12/Mar/2026:08:42:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.22 - - [12/Mar/2026:08:42:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a166" 0.040
+10.8.1.5 - - [12/Mar/2026:08:42:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a167" 0.060
+10.8.2.40 - - [12/Mar/2026:08:43:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.0.14 - - [12/Mar/2026:08:43:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a168" 0.040
+10.8.0.22 - - [12/Mar/2026:08:43:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a169" 0.060
+10.8.1.5 - - [12/Mar/2026:08:44:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.2.40 - - [12/Mar/2026:08:44:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a16a" 0.040
+10.8.0.14 - - [12/Mar/2026:08:44:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a16b" 0.060
+10.8.0.22 - - [12/Mar/2026:08:45:02 +0000] "GET /health HTTP/1.1" 200 18 "-" "kube-probe/1.29"
+10.8.1.5 - - [12/Mar/2026:08:45:15 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a16c" 0.040
+10.8.2.40 - - [12/Mar/2026:08:45:35 +0000] "POST /api/v1/readings HTTP/1.1" 200 86 "-" "DeviceAgent/2.4.1" "req-a16d" 0.060

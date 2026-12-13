@@ -1,0 +1,73 @@
+{"timestamp":"2026-03-12T08:00:15.040Z","level":"info","service":"device-gateway","requestId":"req-a101","durationMs":40,"message":"stored reading for device DEV-10442"}
+{"timestamp":"2026-03-12T08:03:12.030Z","level":"warn","service":"auth","requestId":"req-a170","status":401,"message":"device token rejected for DEV-10442: expired"}
+{"timestamp":"2026-03-12T08:03:15.040Z","level":"info","service":"device-gateway","requestId":"req-a107","durationMs":40,"message":"stored reading for device DEV-10442"}
+{"timestamp":"2026-03-12T08:06:15.040Z","level":"info","service":"device-gateway","requestId":"req-a10d","durationMs":40,"message":"stored reading for device DEV-10442"}
+{"timestamp":"2026-03-12T08:06:22.020Z","level":"warn","service":"device-gateway","requestId":"req-a175","status":404,"message":"no registration for device DEV-99001"}
+{"timestamp":"2026-03-12T08:09:15.040Z","level":"info","service":"device-gateway","requestId":"req-a113","durationMs":40,"message":"stored reading for device DEV-10442"}
+{"timestamp":"2026-03-12T08:09:44.030Z","level":"warn","service":"auth","requestId":"req-a171","status":401,"message":"device token rejected for DEV-22810: expired"}
+{"timestamp":"2026-03-12T08:11:08.020Z","level":"warn","service":"device-gateway","requestId":"req-a176","status":404,"message":"no registration for device DEV-99014"}
+{"timestamp":"2026-03-12T08:12:15.040Z","level":"info","service":"device-gateway","requestId":"req-a119","durationMs":40,"message":"stored reading for device DEV-10442"}
+{"timestamp":"2026-03-12T08:14:11.088Z","level":"error","service":"device-gateway","requestId":"req-7c2e","durationMs":5010,"message":"upstream reading-api returned 502 for device DEV-10442"}
+{"timestamp":"2026-03-12T08:14:22.080Z","level":"error","service":"device-gateway","requestId":"req-a11d","durationMs":4000,"message":"upstream reading-api returned 502 for device DEV-44102"}
+{"timestamp":"2026-03-12T08:14:34.080Z","level":"error","service":"device-gateway","requestId":"req-a11e","durationMs":5000,"message":"upstream reading-api returned 502 for device DEV-11880"}
+{"timestamp":"2026-03-12T08:14:40.010Z","level":"warn","service":"device-gateway","message":"reading-api slow, attempt 3, device DEV-22810"}
+{"timestamp":"2026-03-12T08:14:46.080Z","level":"error","service":"device-gateway","requestId":"req-a11f","durationMs":3000,"message":"upstream reading-api returned 502 for device DEV-10442"}
+{"timestamp":"2026-03-12T08:15:10.080Z","level":"error","service":"device-gateway","requestId":"req-a120","durationMs":4000,"message":"upstream reading-api returned 502 for device DEV-33019"}
+{"timestamp":"2026-03-12T08:15:22.080Z","level":"error","service":"device-gateway","requestId":"req-a121","durationMs":5000,"message":"upstream reading-api returned 502 for device DEV-10418"}
+{"timestamp":"2026-03-12T08:15:34.080Z","level":"error","service":"device-gateway","requestId":"req-a122","durationMs":6000,"message":"upstream reading-api returned 502 for device DEV-44102"}
+{"timestamp":"2026-03-12T08:15:40.010Z","level":"warn","service":"device-gateway","message":"reading-api slow, attempt 1, device DEV-10442"}
+{"timestamp":"2026-03-12T08:15:46.080Z","level":"error","service":"device-gateway","requestId":"req-a123","durationMs":4000,"message":"upstream reading-api returned 502 for device DEV-11880"}
+{"timestamp":"2026-03-12T08:16:01.000Z","level":"error","message":
+{"timestamp":"2026-03-12T08:16:10.080Z","level":"error","service":"device-gateway","requestId":"req-a124","durationMs":3000,"message":"upstream reading-api returned 502 for device DEV-22810"}
+{"timestamp":"2026-03-12T08:16:22.080Z","level":"error","service":"device-gateway","requestId":"req-a125","durationMs":4000,"message":"upstream reading-api returned 502 for device DEV-33019"}
+{"timestamp":"2026-03-12T08:16:34.080Z","level":"error","service":"device-gateway","requestId":"req-a126","durationMs":5000,"message":"upstream reading-api returned 502 for device DEV-10418"}
+{"timestamp":"2026-03-12T08:16:40.010Z","level":"warn","service":"device-gateway","message":"reading-api slow, attempt 2, device DEV-11880"}
+{"timestamp":"2026-03-12T08:16:46.080Z","level":"error","service":"device-gateway","requestId":"req-a127","durationMs":3000,"message":"upstream reading-api returned 502 for device DEV-44102"}
+{"timestamp":"2026-03-12T08:16:48.090Z","level":"error","service":"device-gateway","requestId":"req-a16e","durationMs":15200,"message":"upstream reading-api returned 504 for device DEV-22810"}
+{"timestamp":"2026-03-12T08:17:10.080Z","level":"error","service":"device-gateway","requestId":"req-a128","durationMs":4000,"message":"upstream reading-api returned 502 for device DEV-10442"}
+{"timestamp":"2026-03-12T08:17:22.080Z","level":"error","service":"device-gateway","requestId":"req-a129","durationMs":5000,"message":"upstream reading-api returned 502 for device DEV-22810"}
+{"timestamp":"2026-03-12T08:17:34.080Z","level":"error","service":"device-gateway","requestId":"req-a12a","durationMs":6000,"message":"upstream reading-api returned 502 for device DEV-33019"}
+{"timestamp":"2026-03-12T08:17:40.010Z","level":"warn","service":"device-gateway","message":"reading-api slow, attempt 3, device DEV-44102"}
+{"timestamp":"2026-03-12T08:17:46.080Z","level":"error","service":"device-gateway","requestId":"req-a12b","durationMs":4000,"message":"upstream reading-api returned 502 for device DEV-10418"}
+{"timestamp":"2026-03-12T08:18:10.080Z","level":"error","service":"device-gateway","requestId":"req-a12c","durationMs":3000,"message":"upstream reading-api returned 502 for device DEV-11880"}
+{"timestamp":"2026-03-12T08:18:22.080Z","level":"error","service":"device-gateway","requestId":"req-a12d","durationMs":4000,"message":"upstream reading-api returned 502 for device DEV-10442"}
+{"timestamp":"2026-03-12T08:18:33.090Z","level":"error","service":"device-gateway","requestId":"req-a16f","durationMs":15200,"message":"upstream reading-api returned 504 for device DEV-33019"}
+{"timestamp":"2026-03-12T08:18:34.080Z","level":"error","service":"device-gateway","requestId":"req-a12e","durationMs":5000,"message":"upstream reading-api returned 502 for device DEV-22810"}
+{"timestamp":"2026-03-12T08:18:40.010Z","level":"warn","service":"device-gateway","message":"reading-api slow, attempt 1, device DEV-10418"}
+{"timestamp":"2026-03-12T08:18:46.080Z","level":"error","service":"device-gateway","requestId":"req-a12f","durationMs":3000,"message":"upstream reading-api returned 502 for device DEV-33019"}
+{"timestamp":"2026-03-12T08:19:10.080Z","level":"error","service":"device-gateway","requestId":"req-a130","durationMs":4000,"message":"upstream reading-api returned 502 for device DEV-44102"}
+{"timestamp":"2026-03-12T08:19:22.080Z","level":"error","service":"device-gateway","requestId":"req-a131","durationMs":5000,"message":"upstream reading-api returned 502 for device DEV-11880"}
+{"timestamp":"2026-03-12T08:19:34.080Z","level":"error","service":"device-gateway","requestId":"req-a132","durationMs":6000,"message":"upstream reading-api returned 502 for device DEV-10442"}
+{"timestamp":"2026-03-12T08:19:40.010Z","level":"warn","service":"device-gateway","message":"reading-api slow, attempt 2, device DEV-33019"}
+{"timestamp":"2026-03-12T08:19:46.080Z","level":"error","service":"device-gateway","requestId":"req-a133","durationMs":4000,"message":"upstream reading-api returned 502 for device DEV-22810"}
+{"timestamp":"2026-03-12T08:20:10.080Z","level":"error","service":"device-gateway","requestId":"req-a134","durationMs":3000,"message":"upstream reading-api returned 502 for device DEV-10418"}
+{"timestamp":"2026-03-12T08:20:22.080Z","level":"error","service":"device-gateway","requestId":"req-a135","durationMs":4000,"message":"upstream reading-api returned 502 for device DEV-44102"}
+{"timestamp":"2026-03-12T08:20:34.080Z","level":"error","service":"device-gateway","requestId":"req-a136","durationMs":5000,"message":"upstream reading-api returned 502 for device DEV-11880"}
+{"timestamp":"2026-03-12T08:20:40.010Z","level":"warn","service":"device-gateway","message":"reading-api slow, attempt 3, device DEV-22810"}
+{"timestamp":"2026-03-12T08:20:46.080Z","level":"error","service":"device-gateway","requestId":"req-a137","durationMs":3000,"message":"upstream reading-api returned 502 for device DEV-10442"}
+{"timestamp":"2026-03-12T08:21:05.030Z","level":"warn","service":"auth","requestId":"req-a172","status":401,"message":"device token rejected for DEV-11880: expired"}
+{"timestamp":"2026-03-12T08:21:10.080Z","level":"error","service":"device-gateway","requestId":"req-a138","durationMs":4000,"message":"upstream reading-api returned 502 for device DEV-33019"}
+{"timestamp":"2026-03-12T08:21:22.080Z","level":"error","service":"device-gateway","requestId":"req-a139","durationMs":5000,"message":"upstream reading-api returned 502 for device DEV-10418"}
+{"timestamp":"2026-03-12T08:21:34.080Z","level":"error","service":"device-gateway","requestId":"req-a13a","durationMs":6000,"message":"upstream reading-api returned 502 for device DEV-44102"}
+{"timestamp":"2026-03-12T08:21:40.010Z","level":"warn","service":"device-gateway","message":"reading-api slow, attempt 1, device DEV-10442"}
+{"timestamp":"2026-03-12T08:21:46.080Z","level":"error","service":"device-gateway","requestId":"req-a13b","durationMs":4000,"message":"upstream reading-api returned 502 for device DEV-11880"}
+{"timestamp":"2026-03-12T08:22:10.080Z","level":"error","service":"device-gateway","requestId":"req-a13c","durationMs":3000,"message":"upstream reading-api returned 502 for device DEV-22810"}
+{"timestamp":"2026-03-12T08:22:22.080Z","level":"error","service":"device-gateway","requestId":"req-a13d","durationMs":4000,"message":"upstream reading-api returned 502 for device DEV-33019"}
+{"timestamp":"2026-03-12T08:22:34.080Z","level":"error","service":"device-gateway","requestId":"req-a13e","durationMs":5000,"message":"upstream reading-api returned 502 for device DEV-10418"}
+{"timestamp":"2026-03-12T08:22:40.010Z","level":"warn","service":"device-gateway","message":"reading-api slow, attempt 2, device DEV-11880"}
+{"timestamp":"2026-03-12T08:22:46.080Z","level":"error","service":"device-gateway","requestId":"req-a13f","durationMs":3000,"message":"upstream reading-api returned 502 for device DEV-44102"}
+{"timestamp":"2026-03-12T08:24:15.040Z","level":"info","service":"device-gateway","requestId":"req-a142","durationMs":40,"message":"stored reading for device DEV-33019"}
+{"timestamp":"2026-03-12T08:24:37.020Z","level":"warn","service":"device-gateway","requestId":"req-a177","status":404,"message":"no registration for device DEV-99022"}
+{"timestamp":"2026-03-12T08:27:15.040Z","level":"info","service":"device-gateway","requestId":"req-a148","durationMs":40,"message":"stored reading for device DEV-33019"}
+{"timestamp":"2026-03-12T08:27:18.030Z","level":"warn","service":"auth","requestId":"req-a173","status":401,"message":"device token rejected for DEV-44102: expired"}
+{"timestamp":"2026-03-12T08:30:05.015Z","level":"warn","service":"device-gateway","requestId":"req-a179","status":429,"message":"rate limit exceeded for clinic clinic-14, retry after 2s"}
+{"timestamp":"2026-03-12T08:30:09.015Z","level":"warn","service":"device-gateway","requestId":"req-a17a","status":429,"message":"rate limit exceeded for clinic clinic-15, retry after 4s"}
+{"timestamp":"2026-03-12T08:30:15.040Z","level":"info","service":"device-gateway","requestId":"req-a14e","durationMs":40,"message":"stored reading for device DEV-33019"}
+{"timestamp":"2026-03-12T08:31:02.015Z","level":"warn","service":"device-gateway","requestId":"req-a17b","status":429,"message":"rate limit exceeded for clinic clinic-14, retry after 2s"}
+{"timestamp":"2026-03-12T08:33:14.020Z","level":"warn","service":"device-gateway","requestId":"req-a178","status":404,"message":"no registration for device DEV-99001"}
+{"timestamp":"2026-03-12T08:33:15.040Z","level":"info","service":"device-gateway","requestId":"req-a154","durationMs":40,"message":"stored reading for device DEV-33019"}
+{"timestamp":"2026-03-12T08:36:15.040Z","level":"info","service":"device-gateway","requestId":"req-a15a","durationMs":40,"message":"stored reading for device DEV-33019"}
+{"timestamp":"2026-03-12T08:36:51.030Z","level":"warn","service":"auth","requestId":"req-a174","status":401,"message":"device token rejected for DEV-10418: expired"}
+{"timestamp":"2026-03-12T08:39:15.040Z","level":"info","service":"device-gateway","requestId":"req-a160","durationMs":40,"message":"stored reading for device DEV-33019"}
+{"timestamp":"2026-03-12T08:42:15.040Z","level":"info","service":"device-gateway","requestId":"req-a166","durationMs":40,"message":"stored reading for device DEV-33019"}
+{"timestamp":"2026-03-12T08:45:15.040Z","level":"info","service":"device-gateway","requestId":"req-a16c","durationMs":40,"message":"stored reading for device DEV-33019"}
