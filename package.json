@@ -1,0 +1,33 @@
+{
+  "name": "log-lens",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Troubleshooting desk for application logs: group errors, explain HTTP statuses, trace a request, and draft an escalation note.",
+  "author": "Aliaksandr Manko",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,ui -c auto \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client && npm run build -w server",
+    "start": "npm run start -w server",
+    "serve": "npm run build && npm start",
+    "test": "npm run test -w server",
+    "lint": "eslint . && npm run typecheck -w server && npm run typecheck -w client",
+    "samples": "node scripts/make-sample-incident.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.16.0",
+    "concurrently": "^9.1.2",
+    "eslint": "^9.16.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "globals": "^15.14.0",
+    "typescript-eslint": "^8.18.1"
+  }
+}
